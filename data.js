@@ -39,10 +39,12 @@ const TRIP = {
       "theme": "明治神宮・原宿・渋谷・新宿",
       "items": [
         {
-          "start": "09:00",
-          "title": "明治神宮",
-          "place": "明治神宮",
-          "kind": "sight"
+          "start": "10:00",
+          "title": "警察署見学",
+          "place": "",
+          "kind": "sight",
+          "end": "12:00",
+          "cal": "共有"
         },
         {
           "start": "10:30",
