@@ -61,12 +61,6 @@ const TRIP = {
           "cal": "共有"
         },
         {
-          "start": "17:30",
-          "title": "夕食",
-          "place": "渋谷",
-          "kind": "meal"
-        },
-        {
           "start": "19:30",
           "title": "都庁展望台（無料）・歌舞伎町散策",
           "place": "新宿",
