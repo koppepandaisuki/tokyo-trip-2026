@@ -53,10 +53,12 @@ const TRIP = {
           "kind": "meal"
         },
         {
-          "start": "13:30",
-          "title": "スクランブル交差点・ハチ公",
-          "place": "渋谷",
-          "kind": "sight"
+          "start": "14:00",
+          "title": "けいちゃん集会",
+          "place": "",
+          "kind": "sight",
+          "end": "16:28",
+          "cal": "共有"
         },
         {
           "start": "15:00",
