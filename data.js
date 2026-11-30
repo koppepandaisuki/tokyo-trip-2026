@@ -61,13 +61,6 @@ const TRIP = {
           "cal": "共有"
         },
         {
-          "start": "15:00",
-          "end": "17:00",
-          "title": "SHIBUYA SKY（要予約）",
-          "place": "渋谷スカイ",
-          "kind": "sight"
-        },
-        {
           "start": "17:30",
           "title": "夕食",
           "place": "渋谷",
