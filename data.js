@@ -61,12 +61,6 @@ const TRIP = {
           "cal": "共有"
         },
         {
-          "start": "19:30",
-          "title": "都庁展望台（無料）・歌舞伎町散策",
-          "place": "新宿",
-          "kind": "sight"
-        },
-        {
           "start": "21:30",
           "title": "宿へ戻る",
           "kind": "move"
