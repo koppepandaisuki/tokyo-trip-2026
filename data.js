@@ -47,12 +47,6 @@ const TRIP = {
           "cal": "共有"
         },
         {
-          "start": "10:30",
-          "title": "竹下通り・表参道",
-          "place": "原宿",
-          "kind": "sight"
-        },
-        {
           "start": "12:00",
           "title": "昼食",
           "place": "原宿",
