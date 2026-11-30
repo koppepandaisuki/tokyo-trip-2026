@@ -59,11 +59,6 @@ const TRIP = {
           "kind": "sight",
           "end": "16:28",
           "cal": "共有"
-        },
-        {
-          "start": "21:30",
-          "title": "宿へ戻る",
-          "kind": "move"
         }
       ]
     },
